@@ -1,5 +1,5 @@
 # Work: edit here to add / reorder projects.
-# products: live things with a URL.  opensource: repos (lang + stars).
+# products: things with a URL (optional status replaces the Live badge).  opensource: repos (lang + stars).
 
 products:
   - name: fastgateway.dev
@@ -12,6 +12,13 @@ products:
     description: >-
       Collaborative task prioritization with ICE, RICE, MoSCoW, and WSJF.
       Real-time voting, no signup, consensus without the meeting.
+  - name: pergent.sh
+    url: https://github.com/gopaytech/pergent.sh
+    status: Self-hosted
+    description: >-
+      AI code review for GitLab merge requests and GitHub pull requests, running
+      inside your own cluster. One Kubernetes Job per review and one comment,
+      updated on every push.
 
 opensource:
   - name: frp-operator
