@@ -16,9 +16,9 @@ products:
     url: https://github.com/gopaytech/pergent.sh
     status: Self-hosted
     description: >-
-      AI code review for GitLab merge requests and GitHub pull requests, running
-      inside your own cluster. One Kubernetes Job per review and one comment,
-      updated on every push.
+      Self-hosted AI code review for GitLab merge requests and GitHub pull
+      requests. Runs pergent as one Kubernetes Job per review, with inline
+      findings, re-reviews of only what a push changed, and a dashboard.
 
 opensource:
   - name: frp-operator
@@ -35,6 +35,14 @@ opensource:
     description: >-
       Automate Istio rate limiting with EnvoyFilter versioning. Declarative
       limits without hand-writing filters.
+  - name: pergent
+    url: https://github.com/gopaytech/pergent
+    lang: Go
+    stars: 15
+    description: >-
+      Agentic code review in your CI pipeline. The agent reads, greps, and
+      follows references across the repo before it writes a finding, and a
+      failed review is never reported as a pass.
   - name: Kato
     url: https://github.com/zufardhiyaulhaq/Kato
     lang: Go
@@ -49,6 +57,13 @@ opensource:
     description: >-
       GitOps for many Kubernetes clusters with ArgoCD and Helmfile. One
       repository, a fleet under control.
+  - name: runtime-manager
+    url: https://github.com/zufardhiyaulhaq/runtime-manager
+    lang: Go
+    description: >-
+      A managed add-on catalog for Kubernetes clusters you run yourself. You
+      approve the addons and versions, teams install them through an API or a
+      web UI, and ArgoCD does the deploys.
   - name: safekubectl
     url: https://github.com/zufardhiyaulhaq/safekubectl
     lang: Go

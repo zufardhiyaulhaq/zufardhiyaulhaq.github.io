@@ -30,5 +30,5 @@ Each post has a plain-markdown copy: the post URL without the trailing slash, pl
 
 ### Open source
 {% for p in site.data.projects.opensource %}
-- [{{ p.name }}]({{ p.url }}) ({{ p.lang }}, {{ p.stars }} stars): {{ p.description | strip_newlines }}
+- [{{ p.name }}]({{ p.url }}) ({{ p.lang }}{% if p.stars %}, {{ p.stars }} stars{% endif %}): {{ p.description | strip_newlines }}
 {%- endfor %}
